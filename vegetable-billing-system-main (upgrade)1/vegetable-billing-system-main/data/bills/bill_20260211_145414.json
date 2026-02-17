@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-02-11T14:54:14.039080",
+  "staff": "harshitha",
+  "items": [
+    {
+      "id": 1,
+      "name": "Tomato",
+      "price": 30,
+      "quantity": 2,
+      "unit": "kg",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/023/978/193/small/fresh-whole-red-tomato-isolated-on-white-background-ai-generated-free-photo.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Onion",
+      "price": 40,
+      "quantity": 2,
+      "unit": "kg",
+      "image": "https://urjaseeds.com/cdn/shop/products/onionNASIKRED_900x.jpg?v=1668682407"
+    },
+    {
+      "id": 3,
+      "name": "Potato",
+      "price": 25,
+      "quantity": 7,
+      "unit": "kg",
+      "image": "https://media.istockphoto.com/id/476368139/photo/white-potatoes.jpg?s=612x612&w=0&k=20&c=7OBrd1TuixMJUa6KMnII_QaeRpWUeQzDnTxzLWN-kM0="
+    }
+  ],
+  "subtotal": 315,
+  "gst": 15.75,
+  "total": 330.75,
+  "payment_method": "Cash"
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-02-11T14:47:19.032624",
+  "staff": "harshitha",
+  "items": [
+    {
+      "id": 5,
+      "name": "Cucumber",
+      "price": 20,
+      "quantity": 1,
+      "unit": "piece",
+      "image": "https://urjaseeds.com/cdn/shop/products/cucumber-seeds-malaysia-t103m_900x.jpg?v=1591175147"
+    },
+    {
+      "id": 6,
+      "name": "Broccoli",
+      "price": 60,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://t3.ftcdn.net/jpg/03/15/74/10/360_F_315741081_GRtLOLsZgk98H0aUGbV3toTgjtidF2GM.jpg"
+    }
+  ],
+  "subtotal": 80,
+  "gst": 4.0,
+  "total": 84.0,
+  "payment_method": "Cash"
+}

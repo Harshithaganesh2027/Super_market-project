@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-02-11T14:43:06.073368",
+  "staff": "harshitha",
+  "items": [
+    {
+      "id": 6,
+      "name": "Broccoli",
+      "price": 60,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://t3.ftcdn.net/jpg/03/15/74/10/360_F_315741081_GRtLOLsZgk98H0aUGbV3toTgjtidF2GM.jpg"
+    }
+  ],
+  "subtotal": 60,
+  "gst": 3.0,
+  "total": 63.0,
+  "payment_method": "Cash"
+}

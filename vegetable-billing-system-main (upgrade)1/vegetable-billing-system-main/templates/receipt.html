@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receipt - Supermarket Billing System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body class="receipt-page">
+    <div class="receipt-container">
+        <div class="receipt-content">
+            <!-- Header -->
+            <div class="receipt-header">
+                <h1>🛒 SUPERMARKET BILLING</h1>
+                <p>RECEIPT</p>
+            </div>
+
+            <!-- Receipt Info -->
+            <div class="receipt-info">
+                <div class="info-row">
+                    <span>Bill ID:</span>
+                    <span>{{ bill_id }}</span>
+                </div>
+                <div class="info-row">
+                    <span>Date & Time:</span>
+                    <span id="timestamp"></span>
+                </div>
+                <div class="info-row">
+                    <span>Staff:</span>
+                    <span>{{ bill.staff }}</span>
+                </div>
+                <div class="info-row">
+                    <span>Payment Method:</span>
+                    <span>{{ bill.payment_method }}</span>
+                </div>
+            </div>
+
+            <div class="receipt-divider"></div>
+
+            <!-- Items -->
+            <div class="receipt-items">
+                <h3>Items Purchased</h3>
+                <table class="receipt-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in bill.get('items', []) %}
+                        <tr>
+                            <td>{{ item.name }}</td>
+                            <td>{{ item.quantity }} {{ item.unit }}</td>
+                            <td>₹{{ item.price }}</td>
+                            <td>₹{{ (item.quantity * item.price)|round(2) }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="receipt-divider"></div>
+
+            <!-- Category-wise Summary -->
+            <div class="receipt-category-summary" id="categorySummary">
+                <h3>Category-wise Breakdown</h3>
+                <div id="categorySummaryContent"></div>
+            </div>
+
+            <div class="receipt-divider"></div>
+
+            <!-- Summary -->
+            <div class="receipt-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotalAmount">₹0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>GST (5%):</span>
+                    <span id="taxAmount">₹0.00</span>
+                </div>
+                <div class="summary-row total">
+                    <span>TOTAL AMOUNT:</span>
+                    <span id="totalAmount">₹0.00</span>
+                </div>
+            </div>
+
+            <div class="receipt-divider"></div>
+
+            <!-- Footer -->
+            <div class="receipt-footer">
+                <p>Thank you for your purchase!</p>
+                <p>Please visit again</p>
+                <p id="receiptTime" style="font-size: 12px; margin-top: 10px;"></p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="receipt-actions">
+                <button class="btn btn-primary btn-block" onclick="printReceipt()">
+                    🖨️ Print Receipt
+                </button>
+                <button class="btn btn-success btn-block" onclick="newBilling()">
+                    ➕ New Billing
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function formatDateTime(isoString) {
+            const date = new Date(isoString);
+            const options = {
+                year: 'numeric',
+                month: '2-digit',
+                day: '2-digit',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit'
+            };
+            return date.toLocaleDateString('en-IN', options);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const bill = {{ bill|tojson }};
+            const timestamp = formatDateTime(bill.timestamp);
+            document.getElementById('timestamp').textContent = timestamp;
+            document.getElementById('receiptTime').textContent = 'Printed: ' + new Date().toLocaleString('en-IN');
+            
+            // Display subtotal, GST, and total
+            const subtotal = bill.subtotal || bill.total || 0;
+            const tax = bill.gst || bill.tax || 0;
+            const total = bill.total || 0;
+            
+            document.getElementById('subtotalAmount').textContent = '₹' + (subtotal).toFixed(2);
+            document.getElementById('taxAmount').textContent = '₹' + (tax).toFixed(2);
+            document.getElementById('totalAmount').textContent = '₹' + (total).toFixed(2);
+            
+            // Display category-wise summary
+            displayCategorySummaryReceipt(bill);
+        });
+
+        function displayCategorySummaryReceipt(bill) {
+            const summaryContent = document.getElementById('categorySummaryContent');
+            const categorySummary = bill.category_summary || {};
+            
+            if (Object.keys(categorySummary).length === 0) {
+                // Build category summary from items if not available
+                const categoryMap = {};
+                (bill.items || []).forEach(item => {
+                    const category = item.category || 'Other';
+                    if (!categoryMap[category]) {
+                        categoryMap[category] = { subtotal: 0 };
+                    }
+                    categoryMap[category].subtotal += item.price * item.quantity;
+                });
+                
+                let html = '';
+                Object.keys(categoryMap).sort().forEach(cat => {
+                    html += `
+                        <div style="margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px dotted #ddd; display: flex; justify-content: space-between;">
+                            <span>${cat.replace('_', ' ')}</span>
+                            <span>₹${categoryMap[cat].subtotal.toFixed(2)}</span>
+                        </div>
+                    `;
+                });
+                summaryContent.innerHTML = html;
+            } else {
+                let html = '';
+                Object.keys(categorySummary).sort().forEach(cat => {
+                    const amount = categorySummary[cat].subtotal || 0;
+                    html += `
+                        <div style="margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px dotted #ddd; display: flex; justify-content: space-between;">
+                            <span>${cat.replace('_', ' ')}</span>
+                            <span>₹${amount.toFixed(2)}</span>
+                        </div>
+                    `;
+                });
+                summaryContent.innerHTML = html;
+            }
+        }
+
+        function printReceipt() {
+            window.print();
+        }
+
+        function newBilling() {
+            window.location.href = '/billing';
+        }
+
+        // Auto-print on load (optional - comment out if not needed)
+        // window.addEventListener('load', function() {
+        //     setTimeout(() => {
+        //         window.print();
+        //     }, 500);
+        // });
+    </script>
+</body>
+</html>

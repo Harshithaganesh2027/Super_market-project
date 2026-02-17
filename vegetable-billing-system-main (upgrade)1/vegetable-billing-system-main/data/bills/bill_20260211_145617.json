@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-02-11T14:56:17.143608",
+  "staff": "harshitha",
+  "items": [
+    {
+      "id": 4,
+      "name": "Carrot",
+      "price": 50,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://5.imimg.com/data5/SELLER/Default/2025/3/495998843/WX/SQ/NL/66789684/fresh-organic-carrot.jpg"
+    }
+  ],
+  "subtotal": 50,
+  "gst": 2.5,
+  "total": 52.5,
+  "payment_method": "Card"
+}

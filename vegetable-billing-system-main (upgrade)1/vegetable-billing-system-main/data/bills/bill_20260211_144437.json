@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-02-11T14:44:37.186183",
+  "staff": "harshitha",
+  "items": [
+    {
+      "id": 5,
+      "name": "Cucumber",
+      "price": 20,
+      "quantity": 1,
+      "unit": "piece",
+      "image": "https://urjaseeds.com/cdn/shop/products/cucumber-seeds-malaysia-t103m_900x.jpg?v=1591175147"
+    },
+    {
+      "id": 11,
+      "name": "Lettuce",
+      "price": 40,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO8l4Zet9g0Fu3zdEbqz3V6gEgYtLl1I2sBw&s"
+    }
+  ],
+  "subtotal": 60,
+  "gst": 3.0,
+  "total": 63.0,
+  "payment_method": "Cash"
+}

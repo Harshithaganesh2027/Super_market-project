@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-02-09T14:29:22.145047",
+  "staff": "harshitha",
+  "items": [
+    {
+      "id": 1,
+      "name": "Tomato",
+      "price": 30,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/023/978/193/small/fresh-whole-red-tomato-isolated-on-white-background-ai-generated-free-photo.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Pumpkin",
+      "price": 55,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnD4ClRPG-WHvMkr_f99FGViP_a3mJ3cqdQA&s"
+    }
+  ],
+  "total": 85,
+  "payment_method": "Cash"
+}

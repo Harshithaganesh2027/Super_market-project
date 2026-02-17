@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-02-09T13:54:47.449564",
+  "staff": "staff1",
+  "items": [
+    {
+      "id": 1,
+      "name": "Tomato",
+      "price": 30,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/023/978/193/small/fresh-whole-red-tomato-isolated-on-white-background-ai-generated-free-photo.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Onion",
+      "price": 40,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://urjaseeds.com/cdn/shop/products/onionNASIKRED_900x.jpg?v=1668682407"
+    }
+  ],
+  "total": 70,
+  "payment_method": "UPI"
+}

@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-01-30T13:23:22.919363",
+  "staff": "staff2",
+  "items": [
+    {
+      "id": 1,
+      "name": "Tomato",
+      "price": 30,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=300&h=300&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Onion",
+      "price": 40,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://urjaseeds.com/cdn/shop/products/onionNASIKRED_900x.jpg?v=1668682407"
+    }
+  ],
+  "total": 70,
+  "payment_method": "Cash"
+}

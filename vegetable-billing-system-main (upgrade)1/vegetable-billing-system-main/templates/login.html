@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Login - Supermarket Billing System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <style>
+        .staff-login-container {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .staff-login-box {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 420px;
+        }
+
+        .staff-login-box h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .staff-login-box .subtitle {
+            text-align: center;
+            color: #999;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .staff-login-box .logo {
+            text-align: center;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 500;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+            box-sizing: border-box;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .staff-login-btn, .staff-register-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .staff-login-btn:hover, .staff-register-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .staff-login-btn:active, .staff-register-btn:active {
+            transform: translateY(0);
+        }
+
+        .error-message {
+            color: #e74c3c;
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 10px;
+            background: #fadbd8;
+            border-radius: 5px;
+            display: none;
+        }
+
+        .success-message {
+            color: #27ae60;
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 10px;
+            background: #d5f4e6;
+            border-radius: 5px;
+            display: none;
+        }
+
+        .toggle-section {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .toggle-text {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .toggle-btn {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            background: none;
+            font-size: 14px;
+        }
+
+        .toggle-btn:hover {
+            text-decoration: underline;
+        }
+
+        .form-section {
+            display: none;
+        }
+
+        .form-section.active {
+            display: block;
+        }
+
+        .info-box {
+            background: #e8f4f8;
+            border-left: 4px solid #3498db;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .password-requirements {
+            font-size: 12px;
+            color: #999;
+            margin-top: 8px;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #667eea;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .admin-link {
+            text-align: center;
+            margin-top: 20px;
+            color: #999;
+            font-size: 13px;
+        }
+
+        .admin-link a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .admin-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="staff-login-page">
+    <div class="staff-login-container">
+        <div class="staff-login-box">
+            <div class="logo">👔</div>
+            <h1>Staff Portal</h1>
+            <p class="subtitle">Supermarket Billing System</p>
+
+            <div class="error-message" id="errorMessage"></div>
+            <div class="success-message" id="successMessage"></div>
+            <div class="loading" id="loadingSpinner">
+                <div class="spinner"></div>
+            </div>
+
+            <!-- Login Form -->
+            <div id="loginForm" class="form-section active">
+                <div class="info-box">
+                    ℹ️ <strong>Existing Staff?</strong> Enter your registered staff name and password to login.
+                </div>
+                <form id="staffLoginForm">
+                    <div class="form-group">
+                        <label for="loginStaffName">Staff Name</label>
+                        <input type="text" id="loginStaffName" name="staff_name" required placeholder="Enter your staff name">
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" name="password" required placeholder="Enter your password">
+                    </div>
+                    <button type="submit" class="staff-login-btn">Login</button>
+                </form>
+            </div>
+
+            <!-- Registration Form -->
+            <div id="registrationForm" class="form-section">
+                <div class="info-box">
+                    ℹ️ <strong>New Staff?</strong> Create your own staff name and password for the first time.
+                </div>
+                <form id="staffRegisterForm">
+                    <div class="form-group">
+                        <label for="registerStaffName">Staff Name</label>
+                        <input type="text" id="registerStaffName" name="staff_name" required placeholder="Create your unique staff name">
+                        <div class="password-requirements">Name must be unique (no spaces)</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Create Password</label>
+                        <input type="password" id="registerPassword" name="password" required placeholder="Create a strong password">
+                        <div class="password-requirements">Minimum 4 characters</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirm_password" required placeholder="Re-enter your password">
+                    </div>
+                    <button type="submit" class="staff-register-btn">Create Account</button>
+                </form>
+            </div>
+
+            <!-- Toggle between login and registration -->
+            <div class="toggle-section">
+                <div id="toggleLoginText" class="toggle-text">
+                    Don't have an account? 
+                    <button type="button" class="toggle-btn" onclick="toggleForm()">Register as New Staff</button>
+                </div>
+                <div id="toggleRegisterText" class="toggle-text" style="display: none;">
+                    Already registered? 
+                    <button type="button" class="toggle-btn" onclick="toggleForm()">Login Here</button>
+                </div>
+            </div>
+
+            <div class="admin-link">
+                🔐 Admin? <a href="/admin-login">Go to Admin Panel</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleForm() {
+            const loginForm = document.getElementById('loginForm');
+            const registrationForm = document.getElementById('registrationForm');
+            const toggleLoginText = document.getElementById('toggleLoginText');
+            const toggleRegisterText = document.getElementById('toggleRegisterText');
+
+            loginForm.classList.toggle('active');
+            registrationForm.classList.toggle('active');
+            toggleLoginText.style.display = toggleLoginText.style.display === 'none' ? 'block' : 'none';
+            toggleRegisterText.style.display = toggleRegisterText.style.display === 'none' ? 'block' : 'none';
+
+            // Clear form fields
+            document.getElementById('staffLoginForm').reset();
+            document.getElementById('staffRegisterForm').reset();
+        }
+
+        // Login form handler
+        document.getElementById('staffLoginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const staffName = document.getElementById('loginStaffName').value;
+            const password = document.getElementById('loginPassword').value;
+            const errorMsg = document.getElementById('errorMessage');
+            const successMsg = document.getElementById('successMessage');
+            const spinner = document.getElementById('loadingSpinner');
+
+            spinner.style.display = 'block';
+            errorMsg.style.display = 'none';
+            successMsg.style.display = 'none';
+
+            try {
+                const response = await fetch('/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        staff_name: staffName,
+                        password: password,
+                        action: 'login'
+                    })
+                });
+
+                spinner.style.display = 'none';
+
+                if (response.ok) {
+                    successMsg.textContent = '✓ Login successful! Redirecting...';
+                    successMsg.style.display = 'block';
+                    setTimeout(() => {
+                        window.location.href = '/billing';
+                    }, 1000);
+                } else {
+                    const data = await response.json();
+                    errorMsg.textContent = data.message || 'Login failed. Please check your credentials.';
+                    errorMsg.style.display = 'block';
+                }
+            } catch (error) {
+                spinner.style.display = 'none';
+                errorMsg.textContent = 'An error occurred. Please try again.';
+                errorMsg.style.display = 'block';
+                console.error('Error:', error);
+            }
+        });
+
+        // Registration form handler
+        document.getElementById('staffRegisterForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const staffName = document.getElementById('registerStaffName').value;
+            const password = document.getElementById('registerPassword').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const errorMsg = document.getElementById('errorMessage');
+            const successMsg = document.getElementById('successMessage');
+            const spinner = document.getElementById('loadingSpinner');
+
+            // Validation
+            if (staffName.trim() === '') {
+                errorMsg.textContent = 'Please enter a staff name';
+                errorMsg.style.display = 'block';
+                return;
+            }
+
+            if (staffName.includes(' ')) {
+                errorMsg.textContent = 'Staff name cannot contain spaces';
+                errorMsg.style.display = 'block';
+                return;
+            }
+
+            if (password.length < 4) {
+                errorMsg.textContent = 'Password must be at least 4 characters';
+                errorMsg.style.display = 'block';
+                return;
+            }
+
+            if (password !== confirmPassword) {
+                errorMsg.textContent = 'Passwords do not match';
+                errorMsg.style.display = 'block';
+                return;
+            }
+
+            spinner.style.display = 'block';
+            errorMsg.style.display = 'none';
+            successMsg.style.display = 'none';
+
+            try {
+                const response = await fetch('/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        staff_name: staffName,
+                        password: password,
+                        action: 'register'
+                    })
+                });
+
+                spinner.style.display = 'none';
+
+                if (response.ok) {
+                    successMsg.textContent = '✓ Registration successful! Logging you in...';
+                    successMsg.style.display = 'block';
+                    setTimeout(() => {
+                        window.location.href = '/billing';
+                    }, 1500);
+                } else {
+                    const data = await response.json();
+                    errorMsg.textContent = data.message || 'Registration failed. Please try again.';
+                    errorMsg.style.display = 'block';
+                }
+            } catch (error) {
+                spinner.style.display = 'none';
+                errorMsg.textContent = 'An error occurred. Please try again.';
+                errorMsg.style.display = 'block';
+                console.error('Error:', error);
+            }
+        });
+    </script>
+</body>
+</html>

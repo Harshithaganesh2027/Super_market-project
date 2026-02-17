@@ -1,0 +1,569 @@
+[
+    {
+        "id": 1,
+        "name": "Tomato",
+        "category": "Vegetables",
+        "price": 30,
+        "stock": 35.0,
+        "image": "https://static.vecteezy.com/system/resources/thumbnails/023/978/193/small/fresh-whole-red-tomato-isolated-on-white-background-ai-generated-free-photo.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 2,
+        "name": "Onion",
+        "category": "Vegetables",
+        "price": 40,
+        "stock": 48,
+        "image": "https://urjaseeds.com/cdn/shop/products/onionNASIKRED_900x.jpg?v=1668682407",
+        "unit": "kg"
+    },
+    {
+        "id": 3,
+        "name": "Potato",
+        "category": "Vegetables",
+        "price": 25,
+        "stock": 31,
+        "image": "https://media.istockphoto.com/id/476368139/photo/white-potatoes.jpg?s=612x612&w=0&k=20&c=7OBrd1TuixMJUa6KMnII_QaeRpWUeQzDnTxzLWN-kM0=",
+        "unit": "kg"
+    },
+    {
+        "id": 4,
+        "name": "Carrot",
+        "category": "Vegetables",
+        "price": 50,
+        "stock": 72,
+        "image": "https://5.imimg.com/data5/SELLER/Default/2025/3/495998843/WX/SQ/NL/66789684/fresh-organic-carrot.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 5,
+        "name": "Cucumber",
+        "category": "Vegetables",
+        "price": 20,
+        "stock": 46,
+        "image": "https://urjaseeds.com/cdn/shop/products/cucumber-seeds-malaysia-t103m_900x.jpg?v=1591175147",
+        "unit": "piece"
+    },
+    {
+        "id": 6,
+        "name": "Broccoli",
+        "category": "Vegetables",
+        "price": 60,
+        "stock": 13.5,
+        "image": "https://t3.ftcdn.net/jpg/03/15/74/10/360_F_315741081_GRtLOLsZgk98H0aUGbV3toTgjtidF2GM.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 7,
+        "name": "Bell Pepper",
+        "category": "Vegetables",
+        "price": 80,
+        "stock": 30,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Green-Yellow-Red-Pepper-2009.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 8,
+        "name": "Spinach",
+        "category": "Vegetables",
+        "price": 35,
+        "stock": 50,
+        "image": "https://cdn.pixabay.com/photo/2022/08/27/04/00/spinach-7413568_1280.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 9,
+        "name": "Garlic",
+        "category": "Vegetables",
+        "price": 100,
+        "stock": 80,
+        "image": "https://connect.healthkart.com/wp-content/uploads/2016/12/Banner-2021-05-05T174631.491.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 10,
+        "name": "Corn",
+        "category": "Vegetables",
+        "price": 45,
+        "stock": 48,
+        "image": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2023/6/28/fresh-corn-on-the-cob-partially-shucked-on-dark-background.jpg.rend.hgtvcom.1280.1280.85.suffix/1687987003387.webp",
+        "unit": "piece"
+    },
+    {
+        "id": 11,
+        "name": "Lettuce",
+        "category": "Vegetables",
+        "price": 40,
+        "stock": 18,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO8l4Zet9g0Fu3zdEbqz3V6gEgYtLl1I2sBw&s",
+        "unit": "kg"
+    },
+    {
+        "id": 12,
+        "name": "Pumpkin",
+        "category": "Vegetables",
+        "price": 55,
+        "stock": 31,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnD4ClRPG-WHvMkr_f99FGViP_a3mJ3cqdQA&s",
+        "unit": "kg"
+    },
+    {
+        "id": 101,
+        "name": "Apple",
+        "category": "Fruits",
+        "price": 120,
+        "stock": 25,
+        "image": "https://i.pinimg.com/736x/f9/86/e4/f986e4d28fa6ad24dfe90475dac6a248.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 102,
+        "name": "Banana",
+        "category": "Fruits",
+        "price": 45,
+        "stock": 60,
+        "image": "https://thumbs.dreamstime.com/b/bunch-bananas-6175887.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 103,
+        "name": "Orange",
+        "category": "Fruits",
+        "price": 85,
+        "stock": 40,
+        "image": "https://www.allrecipes.com/thmb/y_uvjwXWAuD6T0RxaS19jFvZyFU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1205638014-2000-d0fbf9170f2d43eeb046f56eec65319c.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 104,
+        "name": "Mango",
+        "category": "Fruits",
+        "price": 150,
+        "stock": 34,
+        "image": "https://cdn.shopify.com/s/files/1/0039/6096/3118/files/Untitled_dbe9a094-7a5b-4b1c-bdba-95fb42404ac9.jpg?v=1735984683",
+        "unit": "kg"
+    },
+    {
+        "id": 105,
+        "name": "Grapes",
+        "category": "Fruits",
+        "price": 180,
+        "stock": 20,
+        "image": "https://media.istockphoto.com/id/489520104/photo/green-grape-isolated-on-white-background.jpg?s=612x612&w=0&k=20&c=9kg_3pMeBKYnHHjx2JECF61QwzxTikLaQ2w-6A5tOO0=",
+        "unit": "kg"
+    },
+    {
+        "id": 106,
+        "name": "Strawberry",
+        "category": "Fruits",
+        "price": 200,
+        "stock": 15,
+        "image": "https://www.paperandtea.com/cdn/shop/articles/Erdbeere_7f8c4953-41d4-4400-b0c6-718d5b4436d2.jpg?v=1762339145&width=1200",
+        "unit": "kg"
+    },
+    {
+        "id": 201,
+        "name": "Rice",
+        "category": "Groceries",
+        "price": 90,
+        "stock": 100,
+        "image": "https://media.istockphoto.com/id/153737841/photo/rice.jpg?s=612x612&w=0&k=20&c=lfO7iLT0UsDDzra0uBOsN1rvr2d5OEtrG2uwbts33_c=",
+        "unit": "kg"
+    },
+    {
+        "id": 202,
+        "name": "Wheat Flour",
+        "category": "Groceries",
+        "price": 50,
+        "stock": 80,
+        "image": "https://vaerorganic.com/wp-content/uploads/2021/01/Whole-Wheat-Flour.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 203,
+        "name": "Sugar",
+        "category": "Groceries",
+        "price": 55,
+        "stock": 70,
+        "image": "https://img.lb.wbmdstatic.com/vim/live/webmd/consumer_assets/site_images/article_thumbnails/other/spoonful_of_sugar_other/1800x1200_spoonful_of_sugar_other.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 204,
+        "name": "Salt",
+        "category": "Groceries",
+        "price": 25,
+        "stock": 120,
+        "image": "https://c.ndtvimg.com/2024-12/lc9b3jt8_salt_650x400_03_December_24.jpg?im=FeatureCrop,algorithm=dnn,width=1200,height=738",
+        "unit": "kg"
+    },
+    {
+        "id": 205,
+        "name": "Oil",
+        "category": "Groceries",
+        "price": 180,
+        "stock": 50,
+        "image": "https://5.imimg.com/data5/SELLER/Default/2022/6/GV/LY/UU/152827490/sunflower-oil-edible-cooking-oil-refined-sunflower-oil.jpg",
+        "unit": "liter"
+    },
+    {
+        "id": 206,
+        "name": "Tea",
+        "category": "Groceries",
+        "price": 150,
+        "stock": 29,
+        "image": "https://www.bbassets.com/media/uploads/p/l/30004420_15-tata-tea-agni-dust-tea.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 301,
+        "name": "Milk",
+        "category": "Dairy_Products",
+        "price": 70,
+        "stock": 45,
+        "image": "https://nutritionsource.hsph.harvard.edu/wp-content/uploads/2024/11/AdobeStock_354060824-1024x683.jpeg",
+        "unit": "liter"
+    },
+    {
+        "id": 302,
+        "name": "Yogurt",
+        "category": "Dairy_Products",
+        "price": 60,
+        "stock": 35,
+        "image": "https://i.pinimg.com/736x/f8/6b/7c/f86b7c27a8b6dfdf5fa93877952883ff.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 303,
+        "name": "Cheese",
+        "category": "Dairy_Products",
+        "price": 250,
+        "stock": 20,
+        "image": "https://t3.ftcdn.net/jpg/05/66/02/98/360_F_566029808_X7praimuCQt0MsLCmw5d65Pp5KqmTS8e.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 304,
+        "name": "Butter",
+        "category": "Dairy_Products",
+        "price": 450,
+        "stock": 25,
+        "image": "https://media.post.rvohealth.io/wp-content/uploads/2021/04/butter-curls-1200x628-facebook.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 305,
+        "name": "Paneer",
+        "category": "Dairy_Products",
+        "price": 350,
+        "stock": 30,
+        "image": "https://www.sharmispassions.com/wp-content/uploads/2012/09/homemade-paneer.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 401,
+        "name": "Chicken Breast",
+        "category": "Meat and Fish",
+        "price": 380,
+        "stock": 40,
+        "image": "https://www.greenchickchop.in/cdn/shop/files/ChickenBreastBoneless.webp?v=1682572347",
+        "unit": "kg"
+    },
+    {
+        "id": 402,
+        "name": "Fish Fillet",
+        "category": "Meat and Fish",
+        "price": 450,
+        "stock": 25,
+        "image": "https://5.imimg.com/data5/SELLER/Default/2022/11/WF/TC/IU/163340884/fish-500x500.png",
+        "unit": "kg"
+    },
+    {
+        "id": 403,
+        "name": "Mutton",
+        "category": "Meat and Fish",
+        "price": 520,
+        "stock": 20,
+        "image": "https://i2.wp.com/www.freshtohome.com/blog/wp-content/uploads/2024/08/goat-curry-cut.jpg?fit=812%2C542&ssl=1",
+        "unit": "kg"
+    },
+    {
+        "id": 404,
+        "name": "Prawns",
+        "category": "Meat and Fish",
+        "price": 680,
+        "stock": 15,
+        "image": "https://www.fleshkart.com/uploads/product/1590054136-prawns-11.jpg",
+        "unit": "kg"
+    },
+    {
+        "id": 405,
+        "name": "Eggs",
+        "category": "Meat and Fish",
+        "price": 80,
+        "stock": 60,
+        "image": "https://media.post.rvohealth.io/wp-content/uploads/2020/09/health-benefits-of-eggs-732x549-thumbnail-732x549.jpg",
+        "unit": "dozen"
+    },
+    {
+        "id": 406,
+        "name": "Turkey",
+        "category": "Meat and Fish",
+        "price": 650,
+        "stock": 12,
+        "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=500&h=500&fit=crop",
+        "unit": "kg"
+    },
+    {
+        "id": 501,
+        "name": "Potato Chips",
+        "category": "Snacks",
+        "price": 60,
+        "stock": 100,
+        "image": "https://images.unsplash.com/photo-1599599810694-b5ac4dd0a495?w=500&h=500&fit=crop",
+        "unit": "pack"
+    },
+    {
+        "id": 502,
+        "name": "Biscuits",
+        "category": "Snacks",
+        "price": 50,
+        "stock": 85,
+        "image": "https://images.unsplash.com/photo-1585618507382-d68f87f3c0f4?w=500&h=500&fit=crop",
+        "unit": "pack"
+    },
+    {
+        "id": 503,
+        "name": "Cookies",
+        "category": "Snacks",
+        "price": 80,
+        "stock": 70,
+        "image": "https://images.unsplash.com/photo-1587080160696-c9404fec328e?w=500&h=500&fit=crop",
+        "unit": "pack"
+    },
+    {
+        "id": 504,
+        "name": "Mixed Nuts",
+        "category": "Snacks",
+        "price": 280,
+        "stock": 45,
+        "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=500&h=500&fit=crop",
+        "unit": "kg"
+    },
+    {
+        "id": 505,
+        "name": "Popcorn",
+        "category": "Snacks",
+        "price": 100,
+        "stock": 55,
+        "image": "https://images.unsplash.com/photo-1599599810694-b5ac4dd0a495?w=500&h=500&fit=crop",
+        "unit": "pack"
+    },
+    {
+        "id": 506,
+        "name": "Dry Fruits",
+        "category": "Snacks",
+        "price": 350,
+        "stock": 30,
+        "image": "https://images.unsplash.com/photo-1585704374155-8cd30e01cbf1?w=500&h=500&fit=crop",
+        "unit": "kg"
+    },
+    {
+        "id": 601,
+        "name": "Moisturizer",
+        "category": "Skincare",
+        "price": 450,
+        "stock": 50,
+        "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500&h=500&fit=crop",
+        "unit": "bottle"
+    },
+    {
+        "id": 602,
+        "name": "Face Wash",
+        "category": "Skincare",
+        "price": 280,
+        "stock": 65,
+        "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500&h=500&fit=crop",
+        "unit": "bottle"
+    },
+    {
+        "id": 603,
+        "name": "Sunscreen SPF 50",
+        "category": "Skincare",
+        "price": 520,
+        "stock": 40,
+        "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&h=500&fit=crop",
+        "unit": "bottle"
+    },
+    {
+        "id": 604,
+        "name": "Face Serum",
+        "category": "Skincare",
+        "price": 650,
+        "stock": 35,
+        "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500&h=500&fit=crop",
+        "unit": "bottle"
+    },
+    {
+        "id": 605,
+        "name": "Lip Balm",
+        "category": "Skincare",
+        "price": 120,
+        "stock": 90,
+        "image": "https://images.unsplash.com/photo-1587823064664-37abf8184d5f?w=500&h=500&fit=crop",
+        "unit": "piece"
+    },
+    {
+        "id": 606,
+        "name": "Night Cream",
+        "category": "Skincare",
+        "price": 580,
+        "stock": 32,
+        "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500&h=500&fit=crop",
+        "unit": "jar"
+    },
+    {
+        "id": 901,
+        "name": "Shampoo",
+        "category": "Skincare",
+        "price": 280,
+        "stock": 70,
+        "image": "https://images.unsplash.com/photo-1680385436819-d1b1c3f61ded?w=500&h=500&fit=crop",
+        "unit": "bottle"
+    },
+    {
+        "id": 902,
+        "name": "Conditioner",
+        "category": "Skincare",
+        "price": 320,
+        "stock": 60,
+        "image": "https://images.unsplash.com/photo-1680385436819-d1b1c3f61ded?w=500&h=500&fit=crop",
+        "unit": "bottle"
+    },
+    {
+        "id": 903,
+        "name": "Deodorant",
+        "category": "Skincare",
+        "price": 200,
+        "stock": 85,
+        "image": "https://images.unsplash.com/photo-1571875257727-256c39da7aae?w=500&h=500&fit=crop",
+        "unit": "stick"
+    },
+    {
+        "id": 904,
+        "name": "Toothpaste",
+        "category": "Skincare",
+        "price": 80,
+        "stock": 120,
+        "image": "https://images.unsplash.com/photo-1607945591411-07134e71a2a9?w=500&h=500&fit=crop",
+        "unit": "tube"
+    },
+    {
+        "id": 905,
+        "name": "Soap",
+        "category": "Skincare",
+        "price": 60,
+        "stock": 140,
+        "image": "https://images.unsplash.com/photo-1600857061226-98d5d8bdf991?w=500&h=500&fit=crop",
+        "unit": "bar"
+    },
+    {
+        "id": 906,
+        "name": "Body Lotion",
+        "category": "Skincare",
+        "price": 350,
+        "stock": 50,
+        "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500&h=500&fit=crop",
+        "unit": "bottle"
+    },
+    {
+        "id": 1001,
+        "name": "Laundry Detergent",
+        "category": "More",
+        "price": 280,
+        "stock": 70,
+        "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500&h=500&fit=crop",
+        "unit": "liter"
+    },
+    {
+        "id": 1002,
+        "name": "Dish Soap",
+        "category": "More",
+        "price": 80,
+        "stock": 100,
+        "image": "https://images.unsplash.com/photo-1584169391537-e7b3f8509f2f?w=500&h=500&fit=crop",
+        "unit": "bottle"
+    },
+    {
+        "id": 1003,
+        "name": "Toilet Paper",
+        "category": "More",
+        "price": 150,
+        "stock": 120,
+        "image": "https://images.unsplash.com/photo-1585743860220-e95a93a75098?w=500&h=500&fit=crop",
+        "unit": "roll"
+    },
+    {
+        "id": 1004,
+        "name": "Tissues",
+        "category": "More",
+        "price": 60,
+        "stock": 140,
+        "image": "https://images.unsplash.com/photo-1584756694712-cf8b5b5b1f23?w=500&h=500&fit=crop",
+        "unit": "pack"
+    },
+    {
+        "id": 1005,
+        "name": "Notebook",
+        "category": "More",
+        "price": 40,
+        "stock": 200,
+        "image": "https://images.unsplash.com/photo-1544716278-ca5e3af4abd8?w=500&h=500&fit=crop",
+        "unit": "piece"
+    },
+    {
+        "id": 1006,
+        "name": "Pen Set",
+        "category": "More",
+        "price": 100,
+        "stock": 150,
+        "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=500&h=500&fit=crop",
+        "unit": "pack"
+    },
+    {
+        "id": 1007,
+        "name": "Disinfectant",
+        "category": "More",
+        "price": 200,
+        "stock": 80,
+        "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=500&h=500&fit=crop",
+        "unit": "liter"
+    },
+    {
+        "id": 1008,
+        "name": "Pet Dog Food",
+        "category": "More",
+        "price": 350,
+        "stock": 45,
+        "image": "https://images.unsplash.com/photo-1568152950566-c1bf43f0a86d?w=500&h=500&fit=crop",
+        "unit": "kg"
+    },
+    {
+        "id": 1009,
+        "name": "Light Bulb",
+        "category": "More",
+        "price": 120,
+        "stock": 60,
+        "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?w=500&h=500&fit=crop",
+        "unit": "piece"
+    },
+    {
+        "id": 1010,
+        "name": "Books - Novel",
+        "category": "More",
+        "price": 350,
+        "stock": 35,
+        "image": "https://images.unsplash.com/photo-1507842217343-583f7270bfba?w=500&h=500&fit=crop",
+        "unit": "piece"
+    }
+]

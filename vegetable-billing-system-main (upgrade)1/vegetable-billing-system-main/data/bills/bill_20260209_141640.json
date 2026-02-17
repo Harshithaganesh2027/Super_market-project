@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-02-09T14:16:40.725977",
+  "staff": "staff1",
+  "items": [
+    {
+      "id": 1,
+      "name": "Tomato",
+      "price": 30,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/023/978/193/small/fresh-whole-red-tomato-isolated-on-white-background-ai-generated-free-photo.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Onion",
+      "price": 40,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://urjaseeds.com/cdn/shop/products/onionNASIKRED_900x.jpg?v=1668682407"
+    },
+    {
+      "id": 12,
+      "name": "Pumpkin",
+      "price": 55,
+      "quantity": 5,
+      "unit": "kg",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnD4ClRPG-WHvMkr_f99FGViP_a3mJ3cqdQA&s"
+    },
+    {
+      "id": 6,
+      "name": "Broccoli",
+      "price": 60,
+      "quantity": 2,
+      "unit": "kg",
+      "image": "https://t3.ftcdn.net/jpg/03/15/74/10/360_F_315741081_GRtLOLsZgk98H0aUGbV3toTgjtidF2GM.jpg"
+    }
+  ],
+  "total": 465,
+  "payment_method": "Cash"
+}

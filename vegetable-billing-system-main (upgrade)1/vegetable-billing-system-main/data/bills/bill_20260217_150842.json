@@ -1,0 +1,81 @@
+{
+  "timestamp": "2026-02-17T15:08:42.046897",
+  "staff": "harshitha",
+  "items": [
+    {
+      "id": 1,
+      "name": "Tomato",
+      "category": "Vegetables",
+      "price": 30,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/023/978/193/small/fresh-whole-red-tomato-isolated-on-white-background-ai-generated-free-photo.jpg"
+    },
+    {
+      "id": 104,
+      "name": "Mango",
+      "category": "Fruits",
+      "price": 150,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://cdn.shopify.com/s/files/1/0039/6096/3118/files/Untitled_dbe9a094-7a5b-4b1c-bdba-95fb42404ac9.jpg?v=1735984683"
+    },
+    {
+      "id": 206,
+      "name": "Tea",
+      "category": "Groceries",
+      "price": 150,
+      "quantity": 1,
+      "unit": "kg",
+      "image": "https://www.bbassets.com/media/uploads/p/l/30004420_15-tata-tea-agni-dust-tea.jpg"
+    }
+  ],
+  "category_summary": {
+    "Vegetables": {
+      "items": [
+        {
+          "id": 1,
+          "name": "Tomato",
+          "category": "Vegetables",
+          "price": 30,
+          "quantity": 1,
+          "unit": "kg",
+          "image": "https://static.vecteezy.com/system/resources/thumbnails/023/978/193/small/fresh-whole-red-tomato-isolated-on-white-background-ai-generated-free-photo.jpg"
+        }
+      ],
+      "subtotal": 30
+    },
+    "Fruits": {
+      "items": [
+        {
+          "id": 104,
+          "name": "Mango",
+          "category": "Fruits",
+          "price": 150,
+          "quantity": 1,
+          "unit": "kg",
+          "image": "https://cdn.shopify.com/s/files/1/0039/6096/3118/files/Untitled_dbe9a094-7a5b-4b1c-bdba-95fb42404ac9.jpg?v=1735984683"
+        }
+      ],
+      "subtotal": 150
+    },
+    "Groceries": {
+      "items": [
+        {
+          "id": 206,
+          "name": "Tea",
+          "category": "Groceries",
+          "price": 150,
+          "quantity": 1,
+          "unit": "kg",
+          "image": "https://www.bbassets.com/media/uploads/p/l/30004420_15-tata-tea-agni-dust-tea.jpg"
+        }
+      ],
+      "subtotal": 150
+    }
+  },
+  "subtotal": 330,
+  "gst": 16.5,
+  "total": 346.5,
+  "payment_method": "Cash"
+}
